@@ -1,4 +1,3 @@
-import { useMemo } from "react";
 import {
   Card,
   CardBody,
@@ -15,6 +14,7 @@ import {
   computeDAGLayout,
   useCanvasState,
   useHostTheme,
+  useMemo,
 } from "cursor/canvas";
 
 type Importance = "core" | "major" | "supporting";
